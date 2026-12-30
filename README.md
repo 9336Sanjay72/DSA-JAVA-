@@ -340,6 +340,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0301-remove-invalid-parentheses](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0344-reverse-string](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0344-reverse-string/) | Easy |
 | [0449-serialize-and-deserialize-bst](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
+| [0583-delete-operation-for-two-strings](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0784-letter-case-permutation](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0784-letter-case-permutation/) | Medium |
 | [0856-score-of-parentheses](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0856-score-of-parentheses/) | Medium |
@@ -522,6 +523,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0416-partition-equal-subset-sum](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0494-target-sum](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0494-target-sum/) | Medium |
 | [0518-coin-change-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0518-coin-change-ii/) | Medium |
+| [0583-delete-operation-for-two-strings](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0714-best-time-to-buy-and-sell-stock-with-transaction-fee/) | Medium |
 | [0877-stone-game](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0877-stone-game/) | Medium |
@@ -833,5 +835,6 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0583-delete-operation-for-two-strings](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1143-longest-common-subsequence/) | Medium |
 <!---LeetCode Topics End-->
