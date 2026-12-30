@@ -350,6 +350,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
@@ -528,6 +529,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0940-distinct-subsequences-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
+| [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1463-cherry-pickup-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
