@@ -337,6 +337,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0020-valid-parentheses](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0032-longest-valid-parentheses/) | Hard |
+| [0072-edit-distance](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0072-edit-distance/) | Medium |
 | [0079-word-search](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0079-word-search/) | Medium |
 | [0115-distinct-subsequences](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0115-distinct-subsequences/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
@@ -513,6 +514,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0053-maximum-subarray](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0053-maximum-subarray/) | Medium |
 | [0062-unique-paths](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0062-unique-paths/) | Medium |
 | [0063-unique-paths-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0063-unique-paths-ii/) | Medium |
+| [0072-edit-distance](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0072-edit-distance/) | Medium |
 | [0115-distinct-subsequences](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0115-distinct-subsequences/) | Hard |
 | [0120-triangle](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
