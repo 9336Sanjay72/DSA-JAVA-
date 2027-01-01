@@ -62,6 +62,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0977-squares-of-a-sorted-array](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0992-subarrays-with-k-different-integers](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1020-number-of-enclaves](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1020-number-of-enclaves/) | Medium |
+| [1048-longest-string-chain](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1048-longest-string-chain/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
@@ -261,6 +262,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0973-k-closest-points-to-origin](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
+| [1048-longest-string-chain](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1048-longest-string-chain/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
 | [1331-rank-transform-of-an-array](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1331-rank-transform-of-an-array/) | Easy |
@@ -348,6 +350,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0940-distinct-subsequences-ii/) | Hard |
 | [1021-remove-outermost-parentheses](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1021-remove-outermost-parentheses/) | Easy |
+| [1048-longest-string-chain](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1048-longest-string-chain/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -392,6 +395,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0974-subarray-sums-divisible-by-k](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [0992-subarrays-with-k-different-integers](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
+| [1048-longest-string-chain](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1048-longest-string-chain/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1248-count-number-of-nice-subarrays](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1296-divide-array-in-sets-of-k-consecutive-numbers/) | Medium |
@@ -464,6 +468,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0344-reverse-string](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0344-reverse-string/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1048-longest-string-chain](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1048-longest-string-chain/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1963-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -530,6 +535,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | [0877-stone-game](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0877-stone-game/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0940-distinct-subsequences-ii/) | Hard |
+| [1048-longest-string-chain](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1048-longest-string-chain/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1277-count-square-submatrices-with-all-ones/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
