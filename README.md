@@ -572,6 +572,7 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0278-first-bad-version](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0278-first-bad-version/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0540-single-element-in-a-sorted-array](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0713-subarray-product-less-than-k/) | Medium |
@@ -838,4 +839,8 @@ Consistently solving Data Structures &amp; Algorithms problems to strengthen pro
 | ------- | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0583-delete-operation-for-two-strings/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/1143-longest-common-subsequence/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/9336Sanjay72/DSA-JAVA-/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
